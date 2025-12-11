@@ -1,0 +1,9 @@
+[project]
+name = "atom-cli"
+version = "0.0.1"
+description = "Scaffolding tool for the Atom Stack"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+atom-init = "atom_cli.main:main"
